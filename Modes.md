@@ -1,0 +1,1 @@
+This is where an overview of all the modes, as well as what conditionals / personal functions added for them
