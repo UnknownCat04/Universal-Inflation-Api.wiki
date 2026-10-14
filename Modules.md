@@ -29,4 +29,17 @@ Returns itself for modification and calling its functions
 functions:
 * `:hotSwap(new)` - Changes the overbloat animation of this module to the provided animation
 
+# modelSwap.lua
+## Modules
+### Model Swap Inflation
+`UNInf.modelSwapInflation:new(newModel, origModel, infAnim, minInf, maxInf, conditionals)`
+* newModel - [REQUIRED][MODEL PART] What model should this module swap to when you inflate enough?
+* origModel - [REQUIRED][MODEL PART] What model should this module swap away from when you inflate enough?
+* infAnim - [ANIMATION] Plays the animation when the swap occurs. Can be nil for no animation
+* minInf - [0.01][NUMBER] What is the minimum inflation percentage that should activate this module
+* maxInf - [1][NUMBER] What is the maximum inflation percentage that this module should be active for?
+* Conditionals - [{"any"}][TABLE] What conditionals does this module care about
+
+Returns itself for modification
+
 ***
