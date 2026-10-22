@@ -61,7 +61,8 @@ Returns itself for modification
 
 # camControl.lua
 ## Modules
-### UNInf.thirdPersonCam:new(minPull, maxPull, minLift, maxLift, defOffset, minInf, maxInf, conditionals)
+### Third Person Camera
+`UNInf.thirdPersonCam:new(minPull, maxPull, minLift, maxLift, defOffset, minInf, maxInf, conditionals)`
 * Min Pull [0][NUMBER] How far should the camera be pulled back at the minimum inflation for this module?
 * Max Pull [-3][NUMBER] How far should the camera be pulled back at the maximum inflation for this module?
 * Min Lift [0][NUMBER] How much should the camera be lifted up at the minimum inflation for this module?
@@ -73,7 +74,8 @@ Returns itself for modification
 
 Returns itself for modification
 
-### UNInf.firstPersonCam:new(cameraBone,defOffset,minInf,maxInf,conditionals)
+### First Person Camera
+`UNInf.firstPersonCam:new(cameraBone,defOffset,minInf,maxInf,conditionals)`
 * CameraBone [REQUIRED][MODEL PART] What bone should the first person camera be locked to?
 * Def Offset [VECTOR3] What default should this module set the camera to when it is deactivated?
 * Min Inf - [0.01][NUMBER] What is the minimum inflation percentage that should activate this module
